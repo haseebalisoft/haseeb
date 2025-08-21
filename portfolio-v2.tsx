@@ -252,7 +252,7 @@ export default function PortfolioV2() {
             <div className="w-8 h-8 rounded-full bg-gradient-to-br from-teal-400 to-indigo-500 flex items-center justify-center text-white font-bold">
               TA
             </div>
-            <span className="font-bold">Alexendar </span>
+            <span className="font-bold"> Alexander Zmyewski  </span>
           </div>
 
           {/* Navigation */}
@@ -348,7 +348,7 @@ export default function PortfolioV2() {
                 className="text-center lg:text-left"
               >
                 <Badge className="mb-4 bg-blue-500/10 text-blue-500 dark:bg-blue-400/10 dark:text-blue-400">
-                  Software Engineer
+                  Mobile App Developer
                 </Badge>
                 <h1 className="text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
                   Crafting Digital <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">Experiences</span>
