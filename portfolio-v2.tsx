@@ -350,23 +350,23 @@ export default function PortfolioV2() {
           <section id="home" className="min-h-screen flex items-center relative overflow-hidden">
             <div className="absolute inset-0 bg-gradient-to-b from-blue-100 to-purple-100 dark:from-blue-900 dark:to-purple-900 opacity-20"></div>
             <div className="container mx-auto px-4 relative z-10">
-              <div className="grid lg:grid-cols-2 gap-16 items-center">
+              <div className="flex flex-col items-center justify-center text-center">
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6 }}
-                  className="text-center lg:text-left"
+                  className="max-w-4xl mx-auto"
                 >
-                  <Badge className="mb-4 bg-blue-500/10 text-blue-500 dark:bg-blue-400/10 dark:text-blue-400">
+                  <Badge className="mb-4 bg-blue-500/10 text-blue-500 dark:bg-blue-400/10 dark:text-blue-400 mx-auto">
                     Lead Data Engineer
                   </Badge>
                   <h1 className="text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
                     Lead / Principal <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">Data Engineer</span>
                   </h1>
-                  <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0">
+                  <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
                     Results-driven Lead / Principal Data Engineer with 8+ years of experience designing, building, and optimizing enterprise-scale data platforms, lakehouse architectures, and real-time streaming systems across AWS, Azure, and GCP.
                   </p>
-                  <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
+                  <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
                     <Button
                       onClick={handleDownloadResume}
                       className="bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105"
@@ -386,7 +386,7 @@ export default function PortfolioV2() {
                       Explore Projects
                     </Button>
                   </div>
-                  <div className="flex justify-center lg:justify-start gap-6">
+                  <div className="flex justify-center gap-6">
                     <a
                       href="https://github.com/Alexander-app"
                       target="_blank"
@@ -412,25 +412,6 @@ export default function PortfolioV2() {
                     >
                       <Mail size={24} />
                     </a>
-                  </div>
-                </motion.div>
-
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.8 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.6, delay: 0.2 }}
-                  className="hidden lg:flex justify-center items-center"
-                >
-                  <div className="relative">
-                    <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full filter blur-3xl opacity-20 animate-pulse"></div>
-                    <img
-                      src="/profile.jpg"
-                      alt="ALEXANDER ZMYEWSKI"
-                      className="relative z-10 w-80 h-80 rounded-full border-4 border-white dark:border-gray-800 shadow-xl object-cover"
-                    />
-                    <div className="absolute -bottom-4 -right-4 bg-white dark:bg-gray-800 rounded-full p-4 shadow-lg">
-                      <Code size={32} className="text-blue-500" />
-                    </div>
                   </div>
                 </motion.div>
               </div>
