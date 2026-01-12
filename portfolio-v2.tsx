@@ -75,132 +75,142 @@ export default function PortfolioV2() {
   ]
 
   const skills = [
-    { 
-      category: "Mobile Development", 
-      items: ["React Native", "iOS (Swift, Objective-C)", "Android (Java, Kotlin)", "Flutter (Dart)"] 
+    {
+      category: "Data Engineering & Arch",
+      items: ["ETL/ELT", "Data Lakehouse (Delta Lake)", "Data Modeling (Star/Snowflake)", "SCD Type I & II", "Partitioning", "Clustering"]
     },
-    { 
-      category: "Programming Languages", 
-      items: ["JavaScript", "TypeScript", "Swift", "Java", "Kotlin", "Dart", "Objective-C", "C++", ".NET"] 
+    {
+      category: "Big Data & Distributed Processing",
+      items: ["Apache Spark (PySpark, Scala)", "Structured Streaming", "Hadoop (HDFS, Hive, MapReduce)", "Apache Flink", "Apache Beam", "Dask"]
     },
-    { 
-      category: "Frameworks & Tools", 
-      items: ["Redux", "Android SDK", "iOS SDK", "Xcode", "Android Studio", "SwiftUI", "UIKit", "Expo", "CLI Tools", "Node.js"] 
+    {
+      category: "Streaming & CDC",
+      items: ["Apache Kafka", "Kafka Streams", "Kafka Connect", "Debezium", "AWS Kinesis", "Google Pub/Sub", "Event-Driven Arch"]
     },
-    { 
-      category: "API Integration & Protocols", 
-      items: ["RESTful APIs", "GraphQL", "WebSocket"] 
+    {
+      category: "Cloud Platforms",
+      items: ["AWS (Glue, EMR, Redshift, Athena)", "Azure (ADF, Databricks, Synapse)", "GCP (BigQuery, Dataflow, Composer)"]
     },
-    { 
-      category: "UI/UX Design", 
-      items: ["Material Design (Android)", "Human Interface Guidelines (iOS)"] 
+    {
+      category: "Orchestration & Analytics",
+      items: ["Apache Airflow", "dbt", "Prefect", "Dagster", "Tableau", "Power BI", "Superset"]
     },
-    { 
-      category: "Version Control & Testing", 
-      items: ["Git (GitHub, GitLab)", "XCTest", "JUnit", "Jest", "Enzyme"] 
+    {
+      category: "Programming & Databases",
+      items: ["Python", "SQL", "Scala", "Java", "Bash", "Snowflake", "PostgreSQL", "MongoDB", "Cassandra", "Oracle"]
     },
-    { 
-      category: "Data Storage & Sync", 
-      items: ["Firebase", "SQLite", "Core Data", "Room", "AsyncStorage", "Realm"] 
+    {
+      category: "DevOps & Automation",
+      items: ["CI/CD (GitHub Actions, Jenkins)", "Terraform", "Docker", "Kubernetes", "IaC"]
     },
-    { 
-      category: "Development Practices", 
-      items: ["Agile Methodology", "Automated Testing", "Continuous Integration"] 
-    },
-    { 
-      category: "Architecture & State Management", 
-      items: ["Redux", "MVVM", "MVC", "Clean Architecture", "Reactive Programming (RxSwift, RxJava)", "Dependency Injection (Dagger, Koin, Hilt)"] 
+    {
+      category: "Governance & Security",
+      items: ["IAM/RBAC", "HIPAA/GDPR", "Great Expectations", "Data Lineage", "Audit Logging", "Encryption"]
     }
   ];
-  
+
 
   const projects = [
     {
-      title: "Tailor AR",
-      description: "An innovative AR-powered mobile app that allows users to preview clothing and tailoring styles in real time. Features include virtual fitting, measurement tracking, and an interactive shopping experience.",
-      technologies: ["React Native", "Nextjs","Next three js ","  ARcore & Arkit ","Three.js","AR.js","openCV"],
+      title: "Real-Time Patient Monitoring Platform",
+      description: "HIPAA-compliant platform processing 40K+ events/min from EHR & IoT systems. Reduced alert latency from 15 mins to <30s using Kafka and Spark Structured Streaming.",
+      technologies: ["Kafka", "Spark Structured Streaming", "Delta Lake", "Databricks", "Snowflake", "AWS", "Terraform"],
       image: siukimage,
-      github: "",
-      demo: "",
-      unavailableMessage: null
+      github: "#",
+      demo: "#",
+      unavailableMessage: "Enterprise project, source code not public."
     },
     {
-      title: "Creative AI Gen",
-    description: "An AI-powered mobile app that generates creative content including text, images, and design mockups. Users can input prompts to create social media posts, blog ideas, and even AI art directly from their phones. Integrated with cloud storage for saving and sharing generated content.",
-    technologies: ["React Native", "TensorFlow.js", "OpenAI API", "Firebase", "Expo"],
+      title: "Enterprise Data Lake Migration",
+      description: "Migrated 15+ years of legacy data to a modern Azure Lakehouse using ADF and Databricks. Reduced nightly batch runtimes by 60%.",
+      technologies: ["Azure Data Factory", "Databricks", "ADLS Gen2", "Synapse", "PySpark"],
       image: pharmacyImage,
-      github: "https://github.com/Alexander-app",
+      github: "#",
       demo: "#",
-      unavailableMessage: "This is a desktop application and cannot be demoed online. Please check the GitHub repository for more details."
+      unavailableMessage: "Enterprise project, source code not public."
     },
     {
-      title: "CUI HR PORTAL",
-      description: "CUIHR Portal is a faculty management system designed to maintain and organize faculty records within an CUI Attock campus.",
-      technologies: ["React", "Node js","Next js","MySQL","Tailwind CSS"],
+      title: "CDC-Based Data Replication Framework",
+      description: "Built a framework using Debezium and Kafka Connect to replicate PostgreSQL and MySQL data to Snowflake, reducing latency to <2 mins.",
+      technologies: ["Debezium", "Kafka Connect", "PostgreSQL", "MySQL", "Snowflake"],
       image: cuihrportal,
-      github: "https://github.com/Alexander-app",
+      github: "#",
       demo: "#",
-      unavailableMessage: "This project is for internal use at CUI Attock campus and cannot be accessed publicly."
+      unavailableMessage: "Enterprise project, source code not public."
     },
     {
-      title: "Task Hero ",
-      description: "A mobile e-commerce application built with React Native, enabling users to browse, purchase, and manage products and services. Features include secure payments, direct messaging, and a clean mobile-first UI.",
-      technologies: ["React Native", "Redux", "Node.js", "Express.js", "MongoDB", "Mongoose"],
+      title: "Data Quality & Observability Platform",
+      description: "Implemented automated quality checks with Great Expectations and Airflow, covering 120+ rules. Reduced data quality incidents by 70%.",
+      technologies: ["Great Expectations", "Airflow", "Python", "Databricks", "Grafana"],
       image: taskhero,
-      github: "https://github.com/Alexander-app",
-      demo: "https://www.figma.com/design/TN37irm6Ue1no0cIics7V8/TaskHero---UI-UX?node-id=1-19497&p=f&t=L4jUGFJt9o8uBgtX-0",
-      unavailableMessage: "I cannot make the repository public as this project is being developed for a client, and the source code is not intended for public access."
+      github: "#",
+      demo: "#",
+      unavailableMessage: "Enterprise project, source code not public."
     },
     {
-      title: "8Berry",
-    description: "A short-video sharing mobile app inspired by TikTok. Users can record, edit, and share videos with music, filters, and effects. Includes real-time comments, likes, and social sharing features.",
-    technologies: ["React Native", "Firebase", "Node.js", "FFmpeg", "Cloudinary"],
+      title: "Cloud-Native Lakehouse Platform",
+      description: "Architected a 20TB+/month Lakehouse platform using Delta Lake and Databricks. Enabled both batch and real-time analytics with full CI/CD automation.",
+      technologies: ["Delta Lake", "Databricks", "GitHub Actions", "Docker", "Terraform"],
       image: adzysGoods,
-      github: "https://github.com/Alexander-app",
-      demo: "https://www.figma.com/design/iBAVr5tCMkfyFnzpjuMxzN/Stef-old-design--?m=auto&fuid=1305391057384688689",
-      unavailableMessage: "I cannot make the repository public as this project is being developed for a client, and the source code is not intended for public access."
-    },
+      github: "#",
+      demo: "#",
+      unavailableMessage: "Enterprise project, source code not public."
+    }
   ]
 
   const education = [
     {
-      period: "—", // years not mentioned in CV (you can add if known, e.g., 2013–2017)
-      title: "Bachelor of Science in Computer Science",
-      institution: "University of California",
-      marks: "Focused on software development and mobile application programming."
+      period: "—",
+      title: "Bachelor's in Computer Science",
+      institution: "University",
+      marks: "Specialized in Distributed Systems and Cloud Computing."
     }
   ];
-  
+
 
   const experience = [
     {
-      period: "Feb 2022 – Present",
-      title: "Senior React Native Developer",
-      company: "Trango Tech",
-      description: "Oversaw the development and improvement of 25+ mobile applications, ensuring efficient infrastructure, enhanced performance, and improved user engagement.",
-      technologies: ["React Native", "Redux", "Swift", "Kotlin", "Java", "Objective-C", "Node.js", "REST APIs"]
+      period: "12/2022 - Present",
+      title: "Lead Data Engineer",
+      company: "AGIT",
+      description: "Architected a 20TB+/month cloud-native Lakehouse platform. Led cross-functional teams, standardized observability layers, and implemented FinOps strategies reducing costs. Enforced HIPAA/GDPR compliance.",
+      technologies: ["Databricks", "Delta Lake", "Kafka", "Snowflake", "Terraform", "GitHub Actions"]
     },
     {
-      period: "Jul 2018 – Jan 2022",
-      title: "React Native Developer",
-      company: "Westcombe Tech Ltd",
-      description: "Collaborated with cross-functional teams to ship 20+ app features, optimize performance, transition web apps to React Native, and enhance mobile accessibility.",
-      technologies: ["React Native", "Redux", "GraphQL", "REST APIs", "iOS SDK", "Android SDK"]
+      period: "11/2020 - 11/2022",
+      title: "Senior Data Engineer",
+      company: "Mountainise",
+      description: "Designed scalable ETL/ELT pipelines on AWS integrating 50+ data sources. Built CDC ingestion pipelines reducing latency to <2 mins. Optimized Spark workloads for 40% performance gains.",
+      technologies: ["AWS Glue", "Lambda", "EMR", "Snowflake", "Kafka", "Airflow", "dbt"]
     },
     {
-      period: "Apr 2017 – Jun 2018",
-      title: "Junior Mobile App Developer",
-      company: "Shinetech Software",
-      description: "Maintained and enhanced 10+ mobile applications, implemented automated testing and CI/CD pipelines, and supported debugging sessions to improve app stability and user satisfaction.",
-      technologies: ["React Native", "JavaScript", "TypeScript", "CI/CD", "UI/UX Testing"]
+      period: "10/2018 - 10/2020",
+      title: "Data Engineer",
+      company: "SA Data Global",
+      description: "Migrated legacy SQL Server pipelines to Azure (ADF, Databricks, ADLS). Designed enterprise data warehouse schemas and tuned complex SQL queries reducing report runtimes by 70%.",
+      technologies: ["Azure Data Factory", "Azure Databricks", "ADLS Gen2", "SQL Server", "Azure DevOps"]
+    },
+    {
+      period: "04/2016 - 09/2018",
+      title: "Associate Data Engineer",
+      company: "Blue Peak",
+      description: "Built data ingestion pipelines using Python and Airflow. Worked with Hadoop ecosystem (HDFS, Hive). Supported GCP migration initiatives using BigQuery and Dataflow.",
+      technologies: ["Python", "Airflow", "Hadoop", "Hive", "GCP BigQuery", "Dataflow"]
+    },
+    {
+      period: "03/2015 - 03/2016",
+      title: "Data Analyst",
+      company: "Weston Chase",
+      description: "Developed SQL reports and Power BI dashboards. Performed data cleansing and transformation for ETL workflows. Delivered ad-hoc analytics and business insights.",
+      technologies: ["SQL", "Power BI", "ETL", "Data Analysis"]
     }
   ];
-  
+
 
   const handleDownloadResume = () => {
     const link = document.createElement('a');
-    link.href = '/RESUME (2).pdf';
-    link.download = 'Alxendar_Resume.pdf';
+    link.href = '/RESUME.pdf';
+    link.download = 'Hason_Shok_Resume.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -250,9 +260,9 @@ export default function PortfolioV2() {
         <div className="container mx-auto px-4 flex justify-between items-center h-16">
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-full bg-gradient-to-br from-teal-400 to-indigo-500 flex items-center justify-center text-white font-bold">
-              TA
+              HS
             </div>
-            <span className="font-bold"> Alexander Zmyewski  </span>
+            <span className="font-bold"> Hason Shok </span>
           </div>
 
           {/* Navigation */}
@@ -284,7 +294,7 @@ export default function PortfolioV2() {
           </nav>
 
           <div className="flex items-center gap-4">
-           
+
             <Button variant="ghost" size="icon" onClick={() => setDarkMode(!darkMode)} className="rounded-full">
               {darkMode ? <Sun size={20} /> : <Moon size={20} />}
             </Button>
@@ -298,7 +308,7 @@ export default function PortfolioV2() {
               {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </Button>
 
-            
+
           </div>
         </div>
       </header>
@@ -336,216 +346,199 @@ export default function PortfolioV2() {
       <main className="pt-5">
         {/* Hero Section */}
         <main className=" bg-gradient-to-b from-gray-50 to-white dark:from-gray-900 dark:to-gray-800">
-        {/* Hero Section */}
-        <section id="home" className="min-h-screen flex items-center relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-b from-blue-100 to-purple-100 dark:from-blue-900 dark:to-purple-900 opacity-20"></div>
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6 }}
-                className="text-center lg:text-left"
-              >
-                <Badge className="mb-4 bg-blue-500/10 text-blue-500 dark:bg-blue-400/10 dark:text-blue-400">
-                  Mobile App Developer
-                </Badge>
-                <h1 className="text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-                  Crafting Digital <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">Experiences</span>
-                </h1>
-                <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0">
-                Mobile App Developer specializing in React Native, building high-performing, scalable applications for iOS and Android that enhance user engagement and business growth.
-                </p>
-                <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
-                  <Button 
-                    onClick={handleDownloadResume} 
-                    className="bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105"
-                  >
-                    Download Resume
-                  </Button>
-                  <Button 
-                    variant="outline" 
-                    className="border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 font-semibold py-3 px-8 rounded-full transition-all duration-300 hover:bg-gray-100 dark:hover:bg-gray-700"
-                    onClick={() => {
-                      const projectsSection = document.getElementById('projects');
-                      if (projectsSection) {
-                        projectsSection.scrollIntoView({ behavior: 'smooth' });
-                      }
-                    }}
-                  >
-                    Explore Projects
-                  </Button>
-                </div>
-                <div className="flex justify-center lg:justify-start gap-6">
-                  <a
-                    href="https://github.com/Alexander-app"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors z-20"
-                    aria-label="GitHub Profile"
-                  >
-                    <Github size={24} />
-                  </a>
-                  <a
-                    href=""
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors z-20"
-                    aria-label="LinkedIn Profile"
-                  >
-                    <Linkedin size={24} />
-                  </a>
-                  <a
-                    href="mailto:alexander.app98@gmail.com"
-                    className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors z-20"
-                    aria-label="Send Email"
-                  >
-                    <Mail size={24} />
-                  </a>
-                </div>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, scale: 0.8 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                className="hidden lg:flex justify-center items-center"
-              >
-                <div className="relative">
-                  <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full filter blur-3xl opacity-20 animate-pulse"></div>
-                  <img
-                    src="/profile.jpg"
-                    alt="ALEXANDER ZMYEWSKI"
-                    className="relative z-10 w-80 h-80 rounded-full border-4 border-white dark:border-gray-800 shadow-xl object-cover"
-                  />
-                  <div className="absolute -bottom-4 -right-4 bg-white dark:bg-gray-800 rounded-full p-4 shadow-lg">
-                    <Code size={32} className="text-blue-500" />
+          {/* Hero Section */}
+          <section id="home" className="min-h-screen flex items-center relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-b from-blue-100 to-purple-100 dark:from-blue-900 dark:to-purple-900 opacity-20"></div>
+            <div className="container mx-auto px-4 relative z-10">
+              <div className="grid lg:grid-cols-2 gap-16 items-center">
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.6 }}
+                  className="text-center lg:text-left"
+                >
+                  <Badge className="mb-4 bg-blue-500/10 text-blue-500 dark:bg-blue-400/10 dark:text-blue-400">
+                    Lead Data Engineer
+                  </Badge>
+                  <h1 className="text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
+                    Lead / Principal <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">Data Engineer</span>
+                  </h1>
+                  <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0">
+                    Results-driven Lead / Principal Data Engineer with 8+ years of experience designing, building, and optimizing enterprise-scale data platforms, lakehouse architectures, and real-time streaming systems across AWS, Azure, and GCP.
+                  </p>
+                  <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
+                    <Button
+                      onClick={handleDownloadResume}
+                      className="bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105"
+                    >
+                      Download Resume
+                    </Button>
+                    <Button
+                      variant="outline"
+                      className="border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 font-semibold py-3 px-8 rounded-full transition-all duration-300 hover:bg-gray-100 dark:hover:bg-gray-700"
+                      onClick={() => {
+                        const projectsSection = document.getElementById('projects');
+                        if (projectsSection) {
+                          projectsSection.scrollIntoView({ behavior: 'smooth' });
+                        }
+                      }}
+                    >
+                      Explore Projects
+                    </Button>
                   </div>
-                </div>
-              </motion.div>
-            </div>
-          </div>
-        </section>
-
-        {/* About Section */}
-        <section id="about" className="py-10">
-          <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto text-center mb-16">
-              <Badge className="mb-4 bg-green-500/10 text-green-500 dark:bg-green-400/10 dark:text-green-400">
-                About Me
-              </Badge>
-              <h2 className="text-4xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-purple-500">
-              Senior React Native  Mobile Developer
-              </h2>
-              <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
-                Transforming ideas into pTransforming ideas into powerful mobile and web applications with a focus on performance, scalability, and user experience across platformsowerful web applications with a focus on performance, scalability, and user experience.
-              </p>
-            </div>
-
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-              <div className="space-y-8">
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5 }}
-                  viewport={{ once: true }}
-                  className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8 transform hover:scale-105 transition-all duration-300"
-                >
-                  <h3 className="text-2xl font-bold mb-4 text-blue-500 dark:text-blue-400">My Expertise</h3>
-                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
-                  As a Senior React Native Developer, I specialize in building high-performing, cross-platform mobile applications for iOS and Android. With 8+ years of hands-on experience, I have delivered scalable solutions that improve app performance, reduce development time, and enhance user engagement. My expertise spans React Native, Redux, Swift, Kotlin, and JavaScript ecosystems, where I merge cutting-edge mobile technologies with intuitive UI/UX design to create seamless, user-centric experiences. I am passionate about optimizing performance, architecting clean and scalable codebases, and collaborating with cross-functional teams to deliver impactful digital products.
-
-                  </p>
+                  <div className="flex justify-center lg:justify-start gap-6">
+                    <a
+                      href="https://github.com/Alexander-app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors z-20"
+                      aria-label="GitHub Profile"
+                    >
+                      <Github size={24} />
+                    </a>
+                    <a
+                      href=""
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors z-20"
+                      aria-label="LinkedIn Profile"
+                    >
+                      <Linkedin size={24} />
+                    </a>
+                    <a
+                      href="mailto:hassonshok@gmail.com"
+                      className="text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors z-20"
+                      aria-label="Send Email"
+                    >
+                      <Mail size={24} />
+                    </a>
+                  </div>
                 </motion.div>
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: 0.2 }}
-                  viewport={{ once: true }}
-                  className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8 transform hover:scale-105 transition-all duration-300"
-                >
-                  <h3 className="text-2xl font-bold mb-4 text-purple-500 dark:text-purple-400">My Approach</h3>
-                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
-                  I thrive on solving complex challenges and collaborating within diverse teams. My focus is on developing scalable mobile and web solutions that exceed expectations, emphasizing clean code, high performance, and intuitive user interactions to drive lasting impact.
 
-                  </p>
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.6, delay: 0.2 }}
+                  className="hidden lg:flex justify-center items-center"
+                >
+                  <div className="relative">
+                    <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full filter blur-3xl opacity-20 animate-pulse"></div>
+                    <img
+                      src="/profile.jpg"
+                      alt="ALEXANDER ZMYEWSKI"
+                      className="relative z-10 w-80 h-80 rounded-full border-4 border-white dark:border-gray-800 shadow-xl object-cover"
+                    />
+                    <div className="absolute -bottom-4 -right-4 bg-white dark:bg-gray-800 rounded-full p-4 shadow-lg">
+                      <Code size={32} className="text-blue-500" />
+                    </div>
+                  </div>
                 </motion.div>
               </div>
-
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5, delay: 0.4 }}
-                viewport={{ once: true }}
-                className="space-y-8"
-              >
-                <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8">
-                  <h3 className="text-3xl font-bold mb-8 text-center bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">Tech Stack</h3>
-                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-6">
-                    {[
-  // Mobile Frameworks
-  "React Native",
-  "iOS (Swift, Objective-C)",
-  "Android (Java, Kotlin)",
-  "Flutter (Dart)",
-  "SwiftUI",
-  "UIKit",
-  "Expo",
-
-  // State Management & Architecture
-  "Redux",
-  "Google Maps API",
-  "Mapbox",
-
-"CI/CD",
-
-  // Mobile Databases & Storage
-  "Firebase",
-  "SQLite",
-
-
-  // API & Integration
-  "RESTful APIs",
-  "GraphQL",
-  "WebSocket",
-"Github" ,"Git",
-
-
-  // Tools & IDEs
-  "Xcode",
-
-].map((tech, index) => (
-                      <div
-                        key={tech}
-                        className="p-4 rounded-xl bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 flex items-center gap-3 hover:shadow-lg hover:scale-105 transition-all duration-300 ease-in-out"
-                      >
-                        <div className="w-3 h-3 rounded-full bg-gradient-to-r from-blue-400 to-purple-500"></div>
-                        <span className="text-gray-700 dark:text-gray-300 font-medium text-sm">{tech}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                <div className="grid grid-cols-2 gap-6">
-                  <div className="p-6 rounded-xl bg-gradient-to-br from-blue-400 to-purple-500 text-white shadow-lg transform hover:scale-105 transition-all duration-300">
-                    <div className="text-4xl font-bold mb-2">9+</div>
-                    <div className="text-sm uppercase tracking-wide">Years of Experience</div>
-                  </div>
-                  <div className="p-6 rounded-xl bg-gradient-to-br from-green-400 to-blue-500 text-white shadow-lg transform hover:scale-105 transition-all duration-300">
-                    <div className="text-4xl font-bold mb-2">40+</div>
-                    <div className="text-sm uppercase tracking-wide">Projects Completed</div>
-                  </div>
-                </div>
-              </motion.div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        {/* Projects, Experience, Education, and Contact sections would follow here, 
+          {/* About Section */}
+          <section id="about" className="py-10">
+            <div className="container mx-auto px-4">
+              <div className="max-w-3xl mx-auto text-center mb-16">
+                <Badge className="mb-4 bg-green-500/10 text-green-500 dark:bg-green-400/10 dark:text-green-400">
+                  About Me
+                </Badge>
+                <h2 className="text-4xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-purple-500">
+                  Principal Data Engineer
+                </h2>
+                <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
+                  Proven ability to lead cross-functional engineering teams, modernize legacy data ecosystems, and deliver secure, scalable, high-performance analytics solutions.
+                </p>
+              </div>
+
+              <div className="grid lg:grid-cols-2 gap-16 items-center">
+                <div className="space-y-8">
+                  <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5 }}
+                    viewport={{ once: true }}
+                    className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8 transform hover:scale-105 transition-all duration-300"
+                  >
+                    <h3 className="text-2xl font-bold mb-4 text-blue-500 dark:text-blue-400">My Expertise</h3>
+                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+                      Deep expertise in ETL/ELT pipelines, cloud-native data engineering, distributed systems, CDC, big data processing, and workflow orchestration. Strong background in SQL performance tuning, CI/CD automation, Infrastructure as Code (IaC), data governance, data SLAs/SLOs, and cost optimization.
+                    </p>
+                  </motion.div>
+                  <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5, delay: 0.2 }}
+                    viewport={{ once: true }}
+                    className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8 transform hover:scale-105 transition-all duration-300"
+                  >
+                    <h3 className="text-2xl font-bold mb-4 text-purple-500 dark:text-purple-400">My Approach</h3>
+                    <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
+                      I focus on designing metadata-driven frameworks, enforcing data quality/observability, and ensuring security/compliance (HIPAA, GDPR) to build trust in data. I believe in empowering teams through mentorship and standardized engineering practices.
+                    </p>
+                  </motion.div>
+                </div>
+
+                <motion.div
+                  initial={{ opacity: 0, x: 20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 0.5, delay: 0.4 }}
+                  viewport={{ once: true }}
+                  className="space-y-8"
+                >
+                  <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8">
+                    <h3 className="text-3xl font-bold mb-8 text-center bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">Tech Stack</h3>
+                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-6">
+                      {[
+                        "Delta Lake",
+                        "Databricks",
+                        "Snowflake",
+                        "Apache Spark",
+                        "Kafka",
+                        "Airflow",
+                        "dbt",
+                        "AWS",
+                        "Azure",
+                        "GCP",
+                        "Terraform",
+                        "SQL",
+                        "Python",
+                        "CI/CD",
+                        "Docker",
+                        "Kubernetes"
+                      ].map((tech, index) => (
+                        <div
+                          key={tech}
+                          className="p-4 rounded-xl bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 flex items-center gap-3 hover:shadow-lg hover:scale-105 transition-all duration-300 ease-in-out"
+                        >
+                          <div className="w-3 h-3 rounded-full bg-gradient-to-r from-blue-400 to-purple-500"></div>
+                          <span className="text-gray-700 dark:text-gray-300 font-medium text-sm">{tech}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-2 gap-6">
+                    <div className="p-6 rounded-xl bg-gradient-to-br from-blue-400 to-purple-500 text-white shadow-lg transform hover:scale-105 transition-all duration-300">
+                      <div className="text-4xl font-bold mb-2">8+</div>
+                      <div className="text-sm uppercase tracking-wide">Years of Experience</div>
+                    </div>
+                    <div className="p-6 rounded-xl bg-gradient-to-br from-green-400 to-blue-500 text-white shadow-lg transform hover:scale-105 transition-all duration-300">
+                      <div className="text-4xl font-bold mb-2">40+</div>
+                      <div className="text-sm uppercase tracking-wide">Projects Completed</div>
+                    </div>
+                  </div>
+                </motion.div>
+              </div>
+            </div>
+          </section>
+
+          {/* Projects, Experience, Education, and Contact sections would follow here, 
             styled similarly with gradients, animations, and improved layouts */}
-      </main>
+        </main>
 
         {/* About Section */}
-    
+
 
         {/* Experience Section */}
         <section id="experience" className="py-20">
@@ -627,7 +620,7 @@ export default function PortfolioV2() {
                   <Card className="h-full bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700">
                     <CardContent className="p-6">
                       <div className="aspect-video rounded-lg bg-gray-100 dark:bg-gray-700 mb-6">
-                         <Image src={project.image} alt={project.title} width={800} height={500} className=" w-full h-full object-fill" />
+                        <Image src={project.image} alt={project.title} width={800} height={500} className=" w-full h-full object-fill" />
                       </div>
                       <h3 className="text-xl font-bold mb-2">{project.title}</h3>
                       <p className="text-gray-600 dark:text-gray-400 mb-4">{project.description}</p>
@@ -637,8 +630,8 @@ export default function PortfolioV2() {
                         ))}
                       </div>
                       <div className="flex gap-4">
-                        <Button 
-                          variant="outline" 
+                        <Button
+                          variant="outline"
                           className="flex-1"
                           onClick={() => handleProjectLink(project.github, project.unavailableMessage)}
                         >
@@ -647,7 +640,7 @@ export default function PortfolioV2() {
                             Code
                           </div>
                         </Button>
-                        <Button 
+                        <Button
                           className="flex-1 bg-gradient-to-r from-teal-500 to-indigo-500 hover:from-teal-600 hover:to-indigo-600 text-white"
                           onClick={() => handleProjectLink(project.demo, project.unavailableMessage)}
                         >
@@ -742,13 +735,13 @@ export default function PortfolioV2() {
                         <div className="p-2 rounded-full bg-white/20">
                           <Mail size={20} />
                         </div>
-                        <span>alexander.app98@gmail.com</span>
+                        <span>hassonshok@gmail.com</span>
                       </div>
                       <div className="flex items-center gap-4">
                         <div className="p-2 rounded-full bg-white/20">
-                          <Github size={20} />
+                          <User size={20} />
                         </div>
-                        <span>https://github.com/Alexander-app</span>
+                        <span>(567) 654-3996 | Madera, CA</span>
                       </div>
                       <div className="flex items-center gap-4">
                         <div className="p-2 rounded-full bg-white/20">
@@ -845,13 +838,13 @@ export default function PortfolioV2() {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex items-center gap-2 mb-4 md:mb-0">
               <div className="w-8 h-8 rounded-full bg-gradient-to-br from-teal-400 to-indigo-500 flex items-center justify-center text-white font-bold">
-                TA
+                HS
               </div>
-              <span className="font-bold">ALEXANDER ZMYEWSKI</span>
+              <span className="font-bold">Hason Shok</span>
             </div>
 
             <div className="text-gray-500 dark:text-gray-400 text-sm">
-              &copy; {new Date().getFullYear()}ALEXANDER ZMYEWSKI. All rights reserved.
+              &copy; {new Date().getFullYear()} Hason Shok. All rights reserved.
             </div>
 
             <div className="flex gap-4 mt-4 md:mt-0">
@@ -874,7 +867,7 @@ export default function PortfolioV2() {
                 <Linkedin size={20} />
               </a>
               <a
-                href="mailto:alexander.app98@gmail.com"
+                href="mailto:hassonshok@gmail.com"
                 className="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:text-teal-500 dark:hover:text-teal-400 transition-colors"
                 aria-label="Send Email"
               >
